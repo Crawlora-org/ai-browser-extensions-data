@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "The State of AI Browser Extensions 2026 — Open Dataset"
+message: "If you use this dataset, please cite it and link to the study."
+type: dataset
+authors:
+  - name: "Crawlora"
+    website: "https://crawlora.net"
+url: "https://github.com/Crawlora-org/ai-browser-extensions-data"
+repository-artifact: "https://crawlora.net/blog/ai-browser-extensions-2026"
+license: CC-BY-4.0
+date-released: 2026-07-17
+keywords:
+  - ai browser extensions
+  - chrome web store
+  - claude extension
+  - chatgpt extension
+  - browser agent ratings

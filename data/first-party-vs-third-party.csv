@@ -1,0 +1,11 @@
+group,name,developer,users,rating,rating_count
+first_party_lab,Claude,Anthropic,11000000,2.71,1306
+first_party_lab,ChatGPT search,OpenAI,4000000,3.33,1558
+first_party_lab,ChatGPT (browser agent / Codex for Chrome),OpenAI,2000000,3.74,327
+first_party_lab,Perplexity - AI Companion,Perplexity AI,400000,3.83,440
+first_party_lab,Perplexity - AI Search,Perplexity AI,100000,3.65,172
+third_party_aggregator,Sider,ChatGPT Sidebar,5000000,4.92,113374
+third_party_aggregator,Monica,Monica Team,3000000,4.89,32114
+third_party_aggregator,Merlin AI,Foyer Tech,900000,4.79,8792
+third_party_aggregator,MaxAI,MaxAI,700000,4.75,14557
+third_party_aggregator,HARPA AI,HARPA AI LLC,300000,4.69,3147

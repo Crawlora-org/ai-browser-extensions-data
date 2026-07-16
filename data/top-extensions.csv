@@ -1,0 +1,16 @@
+rank,name,developer,users,rating,rating_count,broad_host,collects_data
+1,Grammarly: AI Writing Assistant,Grammarly,35000000,4.5,43097,True,True
+2,Claude,Anthropic,11000000,2.71,1306,True,True
+3,WPS PDF (AI Chat PDF),www.wps.com,7000000,4.49,183,True,True
+4,Zoom Chrome Extension,zoom.us,7000000,3.88,1032,False,True
+5,AnyDoc Translator,www.wps.com,6000000,4.64,504,True,True
+6,Sider: Chat with all AI,ChatGPT Sidebar,5000000,4.92,113374,True,True
+7,Quillbot: AI Writing Assistant,quillbot,5000000,4.7,5583,True,True
+8,DeepL: translate and write with AI,team-browser-extensions,4000000,4.73,12505,False,True
+9,DuckDuckGo Search & Tracker Protection,DuckDuckGo,3000000,4.24,2114,True,False
+10,vidIQ Vision for YouTube,vidIQ,3000000,4.49,10961,True,True
+11,Monica: All-In-One AI Assist,Monica Team,3000000,4.89,32114,True,True
+12,Immersive Translate,Immersive Translate,3000000,3.97,2716,True,False
+13,Coupert - Coupon Finder,Coupert.com,3000000,4.73,11111,True,True
+14,LanguageTool Grammar Checker,lt-extension-publisher,2000000,4.67,12523,False,True
+15,Momentum,Momentum,2000000,4.49,13751,True,True
