@@ -1,6 +1,6 @@
 # The State of AI Browser Extensions 2026 — Open Dataset
 
-Aggregate data behind the study **[The State of AI Browser Extensions 2026: The Labs' Own Extensions Are the Worst-Rated](https://crawlora.net/blog/ai-browser-extensions-2026)**.
+Aggregate data behind the study **[The State of AI Browser Extensions 2026: The Labs' Own Extensions Are the Worst-Rated](https://crawlora.net/blog/ai-browser-extensions-2026?utm_source=github&utm_medium=referral&utm_campaign=ai-browser-extensions-2026)**.
 
 A July 2026 crawl of **39,241 AI-labeled Chrome Web Store extensions**, measuring install counts, star ratings, host permissions, and declared data collection — with a first-party AI-lab vs third-party aggregator comparison.
 
@@ -21,7 +21,7 @@ A July 2026 crawl of **39,241 AI-labeled Chrome Web Store extensions**, measurin
 
 ## Method & caveats
 
-Data was pulled through [Crawlora](https://crawlora.net)'s Chrome Web Store dataset endpoints. User counts are Chrome's **bucketed** install values (e.g. "11,000,000"), not exact. `rating` is the store's mean star score; `rating_count` is the number of reviews and is far smaller than installs (e.g. Claude: 1,306 ratings against 11M installs), so lab scores reflect a small, self-selected sample. The `q="AI"` universe is a keyword match that includes writing, PDF, translation, and scraping tools; the clean apples-to-apples comparison is the lab-vs-aggregator cut. First-party publishers were verified by developer email domain and known extension IDs; impostor/spoofed developer names were excluded.
+Data was pulled through [Crawlora](https://crawlora.net?utm_source=github&utm_medium=referral&utm_campaign=ai-browser-extensions-2026)'s Chrome Web Store dataset endpoints. User counts are Chrome's **bucketed** install values (e.g. "11,000,000"), not exact. `rating` is the store's mean star score; `rating_count` is the number of reviews and is far smaller than installs (e.g. Claude: 1,306 ratings against 11M installs), so lab scores reflect a small, self-selected sample. The `q="AI"` universe is a keyword match that includes writing, PDF, translation, and scraping tools; the clean apples-to-apples comparison is the lab-vs-aggregator cut. First-party publishers were verified by developer email domain and known extension IDs; impostor/spoofed developer names were excluded.
 
 This dataset is **aggregate-only** — no individual reviews, reviewer names, or review text.
 
