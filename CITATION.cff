@@ -9,6 +9,10 @@ url: "https://github.com/Crawlora-org/ai-browser-extensions-data"
 repository-artifact: "https://crawlora.net/blog/ai-browser-extensions-2026"
 license: CC-BY-4.0
 date-released: 2026-07-17
+abstract: >-
+  A July 2026 crawl of 39,241 AI-labeled Chrome Web Store extensions,
+  measuring install counts, star ratings, host permissions, and declared data
+  collection — with a first-party AI-lab vs third-party aggregator comparison.
 keywords:
   - ai browser extensions
   - chrome web store
